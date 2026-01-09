@@ -300,9 +300,10 @@ body {
 
 .stat-divider {
     width: 4px;
-    height: 105px;
+    height: 88px;
     background-color: #F7BE2C;
     opacity: 1;
+    align-self: center;
 }
 
 /* Right Section */
@@ -357,9 +358,13 @@ body {
     border-radius: 20px;
 }
 
+.portrait-3 img {
+    border-radius: 20px 0 0 0;
+}
+
 .portrait-1 {
     background-color: #2196F3;
-    padding: 15px;
+    padding: 0;
     border-radius: 50%;
 }
 
@@ -369,26 +374,27 @@ body {
 
 .portrait-2 {
     background-color: #CE93D8;
-    padding: 15px;
+    padding: 0;
     border-radius: 25px;
 }
 
 .portrait-3 {
     background-color: #F5F5DC;
-    padding: 15px;
-    border-radius: 25px;
+    padding: 0;
+    border-radius: 120px 0 0 120px;
+    overflow: hidden;
 }
 
 .portrait-4 {
     background-color: #FFEB3B;
-    padding: 15px;
-    border-radius: 25px;
+    padding: 0;
+    border-radius: 0 180px 0 0;
     clip-path: polygon(0 0, 100% 0, 95% 100%, 0 100%);
 }
 
 .portrait-5 {
     background-color: #FF5722;
-    padding: 15px;
+    padding: 0;
     border-radius: 50%;
 }
 
@@ -398,7 +404,7 @@ body {
 
 .portrait-6 {
     background-color: #2196F3;
-    padding: 15px;
+    padding: 0;
     border-radius: 25px;
 }
 
